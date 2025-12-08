@@ -1,0 +1,6 @@
+TODO:
+- (done) Port part3 oscilloscope logic into part4 with modular structure.
+- (done) Add sweep duration control via KEY0/KEY1 adjusting timer period ±100ms within valid bounds.
+- (done) Update VGA display to reflect dynamic sample count based on sweep duration.
+- (done) Ensure KEY edge capture handled and stable.
+- (done) Wire cleanup and signal handling similar to part3.
